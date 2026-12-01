@@ -9,4 +9,4 @@ Public legal documents for **Dogdoku**, the cozy Sudoku game by Theophilus Ndukw
 
 Use the Pages URL above in App Store Connect and Google Play Console.
 
-`app-ads.txt` is not published here yet. It needs official AppLovin / AdMob authorized-seller IDs before it can go live at the domain root.
+`app-ads.txt` is not published here yet. It needs official AdMob authorized-seller IDs before it can go live at the domain root.
